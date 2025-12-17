@@ -1,0 +1,36 @@
+format: book
+root: index
+
+parts:
+  - caption: I — Mathematics for Machine Learning
+    chapters:
+      - file: I-math/index
+      - file: I-math/linear-algebra
+      - file: I-math/calculus
+      - file: I-math/probability-stats
+      - file: I-math/gradient-descent-demo
+
+
+  - caption: II — Machine Learning
+    chapters:
+      - file: II-ml/index
+
+  - caption: III — Deep Learning
+    chapters:
+      - file: III-dl/index
+
+  - caption: IV — Natural Language Processing
+    chapters:
+      - file: IV-nlp/index
+
+  - caption: V — TensorFlow
+    chapters:
+      - file: V-tf/index
+
+  - caption: VI — Advanced TensorFlow
+    chapters:
+      - file: VI-adv-tf/index
+
+  - caption: VII — Generative Adversarial Networks
+    chapters:
+      - file: VII-gans/index
